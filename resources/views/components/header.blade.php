@@ -31,7 +31,7 @@
         </div>
     </div>
 
-    <a href="#criar-carreira"
+    <a href="{{ route('user.careers.create') }}"
        class="cursor-pointer inline-flex items-center gap-2 bg-lime-300 text-black px-3 sm:px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold hover:bg-lime-400 transition-colors whitespace-nowrap">
         <span class="text-lg leading-none">+</span>
         

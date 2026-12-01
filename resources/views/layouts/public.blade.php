@@ -14,7 +14,7 @@
                     Sobre
                 </a>
 
-                <a href="{{ route('user.careers.index') }}"
+                <a href="{{ route('login') }}"
                 class="bg-white text-black px-4 py-2 rounded-md text-sm font-semibold hover:bg-lime-400 transition-colors">
                     Entrar/Login
                 </a>

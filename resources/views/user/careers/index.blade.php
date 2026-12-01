@@ -1,6 +1,8 @@
 @extends('layouts.user')
 
-@section('title', 'Carreiras')
+@section('title')
+Carreiras
+@endsection
 
 @section('content')
 

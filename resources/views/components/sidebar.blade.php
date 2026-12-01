@@ -79,6 +79,15 @@
     </nav>
 
 
+    <div>
+        <form method="POST" action="{{ route('logout') }}">
+            @csrf
+            <button type="submit" class="w-full px-4 py-3 rounded-lg text-gray-500 hover:bg-[#1A211D] hover:text-white transition-colors">
+                Sair
+            </button>
+        </form>
+    </div>
+    
     <div class="mt-auto p-3">
         <div class="border-t border-gray-700 pt-3 flex items-center gap-2">
             <div class="w-8 h-8 rounded-md bg-gray-600 flex items-center justify-center text-xs">
