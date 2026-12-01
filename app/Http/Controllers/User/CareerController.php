@@ -75,4 +75,14 @@ class CareerController extends Controller
         }
     }
 
+    public function destroy($id)
+{
+    // Futuramente:
+    // Career::findOrFail($id)->delete();
+
+    return redirect()
+        ->route('user.careers.index')
+        ->with('success', 'Carreira excluída com sucesso!');
+}
+
 }

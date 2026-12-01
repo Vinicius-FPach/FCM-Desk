@@ -20,6 +20,7 @@ Route::group(['prefix' => 'user', 'middleware' => 'auth'], function (){
     Route::post('/careers', [CareerController::class, 'store'] )->name('user.careers.store');
     
     Route::get('/careers/{id}', [CareerController::class, 'detail'] )->name('user.careers.detail');
+    Route::delete('/careers/{id}', [CareerController::class, 'destroy'])->name('user.careers.destroy');
     
     Route::get('/careers/{id}/edit', [CareerController::class, 'edit'] )->name('user.careers.edit');
     Route::post('/careers/{id}', [CareerController::class, 'update'] )->name('user.careers.update');
